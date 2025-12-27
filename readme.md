@@ -107,6 +107,12 @@ Características predominantes:
 - América do Norte
 - Oceania
 
+
+### Distribuição Continental dos Clusters
+O gráfico abaixo mostra a concentração de cidades por continente em cada cluster, evidenciando que o agrupamento capturou padrões geográficos e socioeconômicos relevantes.
+
+![Distribuição Continental por Cluster](images/cluster_continents.png)
+
 ---
 
 ## 🚀 Como Executar o Projeto
